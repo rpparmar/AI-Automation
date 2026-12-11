@@ -1,0 +1,28 @@
+# Build artifacts
+bin/
+obj/
+out/
+publish/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Test and coverage results
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Runtime logs and local secrets
+logs/
+appsettings.*.local.json
+*.db
+*.db-shm
+*.db-wal
