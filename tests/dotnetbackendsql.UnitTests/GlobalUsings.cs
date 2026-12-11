@@ -1,0 +1,9 @@
+global using Xunit;
+global using dotnetbackendsql.Application.Constants;
+global using dotnetbackendsql.Application.SampleItems.DTOs;
+global using dotnetbackendsql.Application.SampleItems.Services;
+global using dotnetbackendsql.Application.SampleItems.Validators;
+global using dotnetbackendsql.Domain.Constants;
+global using dotnetbackendsql.Domain.Entities;
+global using dotnetbackendsql.Domain.Exceptions;
+global using dotnetbackendsql.Domain.Interfaces;
